@@ -79,7 +79,7 @@ format:
 
 ## Professional Summary
 
-Analytical marketing professional currently pursuing an MS in Applied Business Analytics, with experience managing multi-million-dollar budgets and using data to drive business decisions. Skilled in financial forecasting, performance analysis, data visualization, and analytical modeling using Tableau, SQL, Python, and R. Experienced in translating complex business data into actionable insights, optimizing operational workflows, and supporting strategic initiatives across marketing and financial operations.
+Analytical Membership Business Manager currently pursuing an MS in Applied Business Analytics, with a proven track record of managing six-figure client budgets. Experienced in financial forecasting, data-driven strategy, and performance analysis using Tableau and SQL. Dedicated to optimizing operational workflows through analytical and strategic insights to drive business growth and deliver value for clients and partners.
 
 <a href="./cv/CV_Schweitzer.pdf" download class="download-button">
 Click to Download CV
